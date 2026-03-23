@@ -1,0 +1,14 @@
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.AssemblyInfoInputs.cache
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.AssemblyInfo.cs
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.csproj.CoreCompileInputs.cache
+C:\Users\franc\Downloads\PathfindingAssignment\bin\Debug\net10.0\PathfindingAssignment.exe
+C:\Users\franc\Downloads\PathfindingAssignment\bin\Debug\net10.0\PathfindingAssignment.deps.json
+C:\Users\franc\Downloads\PathfindingAssignment\bin\Debug\net10.0\PathfindingAssignment.runtimeconfig.json
+C:\Users\franc\Downloads\PathfindingAssignment\bin\Debug\net10.0\PathfindingAssignment.dll
+C:\Users\franc\Downloads\PathfindingAssignment\bin\Debug\net10.0\PathfindingAssignment.pdb
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.dll
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\refint\PathfindingAssignment.dll
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.pdb
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\PathfindingAssignment.genruntimeconfig.cache
+C:\Users\franc\Downloads\PathfindingAssignment\obj\Debug\net10.0\ref\PathfindingAssignment.dll
